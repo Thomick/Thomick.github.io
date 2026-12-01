@@ -3,7 +3,7 @@ title: "Sequential Membership Inference Attacks"
 collection: publications
 category: conferences
 permalink: /publications/sequential-membership-inference
-date: 2026-02-23
+date: 2026-12-01
 venue: 'Conference on Neural Information Processing Systems (NeurIPS)'
 paperurl: 'https://arxiv.org/abs/2602.16596'
 citation: 'Michel, T., Basu, D., &amp; Kaufmann, E. (2026). &quot;Sequential Membership Inference Attacks.&quot; <i>The 40th Conference on Neural Information Processing Systems (NeurIPS)</i>.'
